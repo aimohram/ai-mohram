@@ -1,9 +1,9 @@
 {
-  "bundleVersion": 3,
+  "bundleVersion": 4,
   "bundleUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/bundles/aim-bundle.zip",
-  "sha256": "db48c3a28521fb0054f5d83473b391c6f1f2001ff2e780259d8f7a0c135a35b6",
+  "sha256": "bb7a5d178228831a3f2ab5ff0d5cd621d5affa1297ab8bb2abdd663621c6d6cc",
   "sizeBytes": 89037,
-  "minApkVersion": 2,
-  "changelog": "حزمة ٣: العناوين بقت raw.githubusercontent مباشرة (بدل تحويل 302) + كاش-بستامب على ملفات JSON بس + نفس إصلاحات ١.٢.٠",
+  "minApkVersion": 3,
+  "changelog": "حزمة ٤: نفس واجهة ٣ (مفيش تغيير في النصوص). منطق إعادة المحاولة والتحقق جوه كود جافا فمحتاج APK ١.٣.٠.",
   "publishedAt": "2026-12-25"
 }
