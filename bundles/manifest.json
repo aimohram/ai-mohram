@@ -1,9 +1,9 @@
 {
-  "bundleVersion": 4,
+  "bundleVersion": 5,
   "bundleUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/bundles/aim-bundle.zip",
-  "sha256": "bb7a5d178228831a3f2ab5ff0d5cd621d5affa1297ab8bb2abdd663621c6d6cc",
-  "sizeBytes": 89037,
+  "sha256": "cfa45818470e3c9e917713b53383a7196257e2915718764025366145d4bace34",
+  "sizeBytes": 89243,
   "minApkVersion": 3,
-  "changelog": "حزمة ٤: نفس واجهة ٣ (مفيش تغيير في النصوص). منطق إعادة المحاولة والتحقق جوه كود جافا فمحتاج APK ١.٣.٠.",
-  "publishedAt": "2026-12-25"
+  "changelog": "حزمة ٥: ترتيب الموديلات بقى من سجل التطبيق أولًا (3.8-flash ← 3.6-flash ← 3.1-flash-lite)، وموديلات المفتاح القديمة/المتحوّلة آخر القائمة، وسطر «اتحوّل تلقائيًا» زي ما هو",
+  "publishedAt": "2026-12-26"
 }
