@@ -1,9 +1,9 @@
 {
-  "bundleVersion": 5,
+  "bundleVersion": 6,
   "bundleUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/bundles/aim-bundle.zip",
-  "sha256": "cfa45818470e3c9e917713b53383a7196257e2915718764025366145d4bace34",
-  "sizeBytes": 89243,
-  "minApkVersion": 3,
-  "changelog": "حزمة ٥: ترتيب الموديلات بقى من سجل التطبيق أولًا (3.8-flash ← 3.6-flash ← 3.1-flash-lite)، وموديلات المفتاح القديمة/المتحوّلة آخر القائمة، وسطر «اتحوّل تلقائيًا» زي ما هو",
+  "sha256": "8dfbaf403d33f51d879bb88de5bcd0e3dd7e3b77e3d5be651add2877784fb9de",
+  "sizeBytes": 89842,
+  "minApkVersion": 4,
+  "changelog": "حزمة ٦: كارت «اختبار تصدير ٣ ثواني» في الإعدادات + تسجيل النتيجة في سجل الأحداث",
   "publishedAt": "2026-12-26"
 }
