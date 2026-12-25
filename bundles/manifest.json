@@ -1,8 +1,9 @@
 {
-  "bundleVersion": 2,
-  "bundleUrl": "https://github.com/aimohram/ai-mohram/raw/main/bundles/aim-bundle.zip",
-  "sha256": "d7c9d3b1592ab60a30a3859a70494da06247e4e78bacbba66ff6e8df5afe0483",
+  "bundleVersion": 3,
+  "bundleUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/bundles/aim-bundle.zip",
+  "sha256": "db48c3a28521fb0054f5d83473b391c6f1f2001ff2e780259d8f7a0c135a35b6",
+  "sizeBytes": 89037,
   "minApkVersion": 2,
-  "changelog": "حزمة الواجهة الأولى: شاشة تحديث التطبيق، شاشة حزمة الواجهة، سطر تبديل الموديل، وإصلاح عرض الصور.",
+  "changelog": "حزمة ٣: العناوين بقت raw.githubusercontent مباشرة (بدل تحويل 302) + كاش-بستامب على ملفات JSON بس + نفس إصلاحات ١.٢.٠",
   "publishedAt": "2026-12-25"
 }
