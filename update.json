@@ -1,10 +1,10 @@
 {
-  "versionCode": 2,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/aimohram/ai-mohram/raw/main/AI-Mohram-Android.apk",
-  "sha256": "1e8993e3d5d29ffc82200d32a4de4d0ae7cd2300ed3df65078a8c12332d381ce",
+  "versionCode": 3,
+  "versionName": "1.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/AI-Mohram-Android.apk",
+  "sha256": "870b2184d6fdfd553bb41374d5213557b107596bcc16ae6d0a5311579f58fa52",
   "sizeBytes": 313593,
   "minVersionCode": 1,
-  "changelog": "١.٢.٠: تحديث ذاتي من جوه التطبيق + حزمة واجهة عن بُعد + إصلاح خطأ 400 في المحادثة المتعددة + عرض الصور في الشات + خطة فيديو محلية بدل التوقف عند ٢٪",
+  "changelog": "١.٣.٠: إعادة محاولة تلقائية (٢٠ ثانية × مرتين) لو بصمة الحزمة أو الـAPK مختلفة بسبب كاش GitHub + كاش-بستامب على لينك الحزمة والـAPK + شريط تقدم أثناء التنزيل",
   "publishedAt": "2026-12-25"
 }
