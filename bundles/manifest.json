@@ -1,0 +1,8 @@
+{
+  "bundleVersion": 2,
+  "bundleUrl": "https://github.com/aimohram/ai-mohram/raw/main/bundles/aim-bundle.zip",
+  "sha256": "d7c9d3b1592ab60a30a3859a70494da06247e4e78bacbba66ff6e8df5afe0483",
+  "minApkVersion": 2,
+  "changelog": "حزمة الواجهة الأولى: شاشة تحديث التطبيق، شاشة حزمة الواجهة، سطر تبديل الموديل، وإصلاح عرض الصور.",
+  "publishedAt": "2026-12-25"
+}
