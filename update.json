@@ -1,10 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.5.0",
+  "versionCode": 6,
+  "versionName": "1.5.1",
   "apkUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/AI-Mohram-Android.apk",
-  "sha256": "bbdd0e08f8f833cda4ff94e43556d86480b84ed1fbbe6b43ee1435585efe430e",
+  "sha256": "9396d67cab47acd7640a026aeaafeb0697a10a6ff3e053caed7d1b20d31e7db1",
   "sizeBytes": 317689,
   "minVersionCode": 1,
-  "changelog": "١.٥.٠: ذاكرة دائمة عن الكابتن (اسم/شغل/حسابات/أسلوب + حقائق وقرارات) بتتحقن في كل رسالة، تبويب «ذاكرة» للتعديل والمسح، وإلغاء التصدير",
+  "changelog": "١.٥.١: التلات زراير العلوية بتستجيب، شيل زرار «إيقاف»، سطر النسخة في الإعدادات، كارت تحديث قديم بيتشال، رسالة فشل واضحة + «افتح اللينك»",
   "publishedAt": "2026-12-26"
 }
