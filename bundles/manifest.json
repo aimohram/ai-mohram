@@ -1,9 +1,9 @@
 {
-  "bundleVersion": 7,
+  "bundleVersion": 8,
   "bundleUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/bundles/aim-bundle.zip",
-  "sha256": "1a57e23602e7a02d45cad9ec6032acd50d44e95e807e6f6e6cdc41e4d7c31be7",
-  "sizeBytes": 90136,
-  "minApkVersion": 4,
-  "changelog": "حزمة ٧: الشات ما بيتقفلش أبدًا — الإرسال بيتعطّل بس والكتابة شغالة، والرسائل أثناء الانشغال بتتحفظ في طابور وتتبعت لوحدها، ومنع إرسال نفس النص مرتين ورا بعض",
+  "sha256": "eed88e50c6e4a02afb033f1f1becb3f2e7e09405eba4f88c35c82b117a2788af",
+  "sizeBytes": 92109,
+  "minApkVersion": 5,
+  "changelog": "حزمة ٨: تبويب «ذاكرة» + استخراج حقائق من الشات + حقن الذاكرة في كل رسالة + الشات ما بيتقفلش + طابور رسائل",
   "publishedAt": "2026-12-26"
 }
