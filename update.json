@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5.1",
+  "versionCode": 8,
+  "versionName": "1.6.0",
   "apkUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/AI-Mohram-Android.apk",
-  "sha256": "9396d67cab47acd7640a026aeaafeb0697a10a6ff3e053caed7d1b20d31e7db1",
-  "sizeBytes": 317689,
+  "sha256": "fa3b4910ed4920439795b4b4d626980cffd84beeba939d43188c75afa119dbb9",
+  "sizeBytes": 321785,
   "minVersionCode": 1,
-  "changelog": "١.٥.١: التلات زراير العلوية بتستجيب، شيل زرار «إيقاف»، سطر النسخة في الإعدادات، كارت تحديث قديم بيتشال، رسالة فشل واضحة + «افتح اللينك»",
+  "changelog": "١.٦.٠: إعادة بناء مسار الرسالة — حالة واحدة لكل رسالة، طابور ظاهر، إعادة محاولة 503 (٢/٥ ثانية) ثم تبديل موديل، رسائل عربية بدون JSON، مؤشر بيكتب بيقفل دايمًا، زرار أعد المحاولة، سطر النسخة في الإعدادات",
   "publishedAt": "2026-12-26"
 }
