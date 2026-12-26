@@ -1,10 +1,10 @@
 {
-  "versionCode": 4,
-  "versionName": "1.4.0",
+  "versionCode": 5,
+  "versionName": "1.5.0",
   "apkUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/AI-Mohram-Android.apk",
-  "sha256": "0de3a9572cd43c0db521660dd6e9bfd4b8470621e809290b2db659a8c09f3f39",
+  "sha256": "bbdd0e08f8f833cda4ff94e43556d86480b84ed1fbbe6b43ee1435585efe430e",
   "sizeBytes": 317689,
   "minVersionCode": 1,
-  "changelog": "١.٤.٠: صوت Gemini TTS بدل صوت الجهاز + مزج مستويات مضبوط + زر اختبار تصدير ٣ ثواني بنتيجة على الشاشة",
+  "changelog": "١.٥.٠: ذاكرة دائمة عن الكابتن (اسم/شغل/حسابات/أسلوب + حقائق وقرارات) بتتحقن في كل رسالة، تبويب «ذاكرة» للتعديل والمسح، وإلغاء التصدير",
   "publishedAt": "2026-12-26"
 }
