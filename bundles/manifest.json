@@ -1,9 +1,9 @@
 {
-  "bundleVersion": 8,
+  "bundleVersion": 9,
   "bundleUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/bundles/aim-bundle.zip",
-  "sha256": "eed88e50c6e4a02afb033f1f1becb3f2e7e09405eba4f88c35c82b117a2788af",
-  "sizeBytes": 92109,
-  "minApkVersion": 5,
-  "changelog": "حزمة ٨: تبويب «ذاكرة» + استخراج حقائق من الشات + حقن الذاكرة في كل رسالة + الشات ما بيتقفلش + طابور رسائل",
+  "sha256": "fa45d5925b7faaffe9e847e593a30b01eaa4914a7a44081fef0fca9c64e53fba",
+  "sizeBytes": 92852,
+  "minApkVersion": 6,
+  "changelog": "حزمة ٩: تفويض ضغطات أزرار المحادثة + سطر النسخة + تنظيف كارت التحديث القديم + لينك احتياطي",
   "publishedAt": "2026-12-26"
 }
