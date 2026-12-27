@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "1.8.4",
+  "versionCode": 22,
+  "versionName": "1.9.2",
   "apkUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/AI-Mohram-Android.apk",
-  "sha256": "ee58205202cb83dd76b94a04f210ab816462de0c87f8ae64f096f170c0fdf5c5",
-  "sizeBytes": 334139,
+  "sha256": "8e4b779ba4bb1c82597aa93971a90922604a05cf834301118ccda9ce17053fc1",
+  "sizeBytes": 338235,
   "minVersionCode": 1,
-  "changelog": "١.٨.٤: مكتبة معرفة + نسخ احتياطي تلقائي في مساحة التطبيق + قفل PIN بكود استرجاع + مهام مجدولة في الخلفية",
+  "changelog": "١.٩.٢: مشاريع ومهام مربوطة بالمحادثات + اختبار نظام حقيقي ١١ فحص + شريط تنقل أنضف",
   "publishedAt": "2026-12-27"
 }
