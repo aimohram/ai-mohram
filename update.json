@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.5",
+  "versionCode": 19,
+  "versionName": "1.8.4",
   "apkUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/AI-Mohram-Android.apk",
-  "sha256": "d1cfde3a71c871e9e31aeab91637a1a69012b3c23898f03aaaefc1ea8270e97a",
-  "sizeBytes": 325881,
+  "sha256": "ee58205202cb83dd76b94a04f210ab816462de0c87f8ae64f096f170c0fdf5c5",
+  "sizeBytes": 334139,
   "minVersionCode": 1,
-  "changelog": "١.٧.٥: المسار بيظهر في سطر لوحده LTR بخط واضح + رد موديل بعد كل أداة + منع تكرار المسار والجملة + اسم الموقع من الطلب",
+  "changelog": "١.٨.٤: مكتبة معرفة + نسخ احتياطي تلقائي في مساحة التطبيق + قفل PIN بكود استرجاع + مهام مجدولة في الخلفية",
   "publishedAt": "2026-12-27"
 }
