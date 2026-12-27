@@ -1,10 +1,10 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.0",
+  "versionCode": 14,
+  "versionName": "1.7.5",
   "apkUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/AI-Mohram-Android.apk",
-  "sha256": "f86899378e54cb83fc3fdc6d533cab302989650ea3484fef1d60d9f85f3e8d31",
-  "sizeBytes": 321785,
+  "sha256": "d1cfde3a71c871e9e31aeab91637a1a69012b3c23898f03aaaefc1ea8270e97a",
+  "sizeBytes": 325881,
   "minVersionCode": 1,
-  "changelog": "١.٧.٠: ردود مصرية بقواعد صريحة + أداة «بوست سوشيال» بتنفيذ فعلي + الذاكرة بتتحقن وبتتستخدم + سطر النسخة",
+  "changelog": "١.٧.٥: المسار بيظهر في سطر لوحده LTR بخط واضح + رد موديل بعد كل أداة + منع تكرار المسار والجملة + اسم الموقع من الطلب",
   "publishedAt": "2026-12-27"
 }
