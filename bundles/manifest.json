@@ -1,9 +1,9 @@
 {
-  "bundleVersion": 11,
+  "bundleVersion": 12,
   "bundleUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/bundles/aim-bundle.zip",
-  "sha256": "aaddc3b70911b2d03f66dbe453ce4024e48424923640060c8a40c23671519b54",
-  "sizeBytes": 93982,
-  "minApkVersion": 8,
-  "changelog": "حزمة ١١: نفس إصلاحات ١.٦.٠ في الواجهة",
-  "publishedAt": "2026-12-26"
+  "sha256": "14877cae4b32522e4ee13d30463a16610cd6dbabf38a2e70275937e80fd12963",
+  "sizeBytes": 95425,
+  "minApkVersion": 9,
+  "changelog": "حزمة ١٢: بوست سوشيال + قواعد اللهجة المصرية + استخدام الذاكرة",
+  "publishedAt": "2026-12-27"
 }
