@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "1.6.0",
+  "versionCode": 9,
+  "versionName": "1.7.0",
   "apkUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/AI-Mohram-Android.apk",
-  "sha256": "fa3b4910ed4920439795b4b4d626980cffd84beeba939d43188c75afa119dbb9",
+  "sha256": "f86899378e54cb83fc3fdc6d533cab302989650ea3484fef1d60d9f85f3e8d31",
   "sizeBytes": 321785,
   "minVersionCode": 1,
-  "changelog": "١.٦.٠: إعادة بناء مسار الرسالة — حالة واحدة لكل رسالة، طابور ظاهر، إعادة محاولة 503 (٢/٥ ثانية) ثم تبديل موديل، رسائل عربية بدون JSON، مؤشر بيكتب بيقفل دايمًا، زرار أعد المحاولة، سطر النسخة في الإعدادات",
-  "publishedAt": "2026-12-26"
+  "changelog": "١.٧.٠: ردود مصرية بقواعد صريحة + أداة «بوست سوشيال» بتنفيذ فعلي + الذاكرة بتتحقن وبتتستخدم + سطر النسخة",
+  "publishedAt": "2026-12-27"
 }
