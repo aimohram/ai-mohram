@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "1.9.3",
+  "versionCode": 25,
+  "versionName": "1.9.5",
   "apkUrl": "https://raw.githubusercontent.com/aimohram/ai-mohram/main/AI-Mohram-Android.apk",
-  "sha256": "79215113b995510010b2f24c1f8dcf19295e3325bf086b01c971384cff8d8bd2",
+  "sha256": "27fe413c70066e8f0b4ea0705339f9f87d87af50d0768eff837bbb7fdcd18ee5",
   "sizeBytes": 338235,
   "minVersionCode": 1,
   "changelog": "الشات مبيقفلش, تكتب وتبعت وهو شغال. ٣ شغلانات في نفس الوقت والباقي طابور. الشغل بيكمّل لو قفلت الصفحة.",
